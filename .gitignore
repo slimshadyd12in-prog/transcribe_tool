@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+newvenv/
+.env/
+
+# Whisper model cache
+models/
+huggingface/
+*.bin
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# OS files
+.DS_Store
+Thumbs.db

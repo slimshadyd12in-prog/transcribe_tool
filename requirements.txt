@@ -1,0 +1,4 @@
+pysimplegui
+faster-whisper
+numpy
+torch    # optional if using CPU only
